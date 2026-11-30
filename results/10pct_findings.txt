@@ -1,0 +1,1 @@
+10pct: 100 eligible users, 11,499 positive training movies. LSH Precision@10 0.0740, Recall@10 0.0859, NDCG@10 0.0976; 43 users had a hit. Exact scores in the same order: 0.0930, 0.1261, 0.1492. Mean neighbour overlap: 33.8% over 50 seeds. Index + query time: LSH 1.4s, exact 0.5s.

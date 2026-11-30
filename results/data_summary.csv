@@ -1,0 +1,15 @@
+metric,value
+catalog_movies,27278
+clean_rows,20000263
+cold_test_positives,4166
+duplicate_rows_removed,0
+eligible_users,135451
+excluded_users,3042
+positive_train_movies,17876
+rated_movies,26744
+raw_rows,20000263
+relevant_test_pairs,1924667
+test_rows,4054451
+train_rows,15945812
+users,138493
+valid_before_dedup,20000263
