@@ -1,0 +1,18 @@
+metric,value
+Positive rating threshold,4.0
+Positive subset fraction,0.5
+K,10
+Training interactions,100228
+Test interactions,608
+Evaluation users,608
+Training movies,9709
+Unordered similar movie pairs,13133629
+Directed similarity rows,26267258
+Similarity runtime seconds,86.81953885099983
+Recommended catalog movies,185
+Catalog coverage at K,0.01905448552889072
+Precision@K,0.0
+Recall@K,0.0
+NDCG@K,0.0
+MAP@K,0.0
+Catalog_Coverage@K,0.01905448552889072
