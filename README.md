@@ -8,7 +8,7 @@ Anees, Malyeka
 Khan, Sobia
 Itani, Hamza
 
-All code was developed ourselves. We used simple pyspark functions to read in data and process it.
+All code was developed ourselves. We used pyspark functions to read in data and process it.
 
 ## How to run and reproduce results:
 
@@ -23,5 +23,7 @@ Filename: LSH_spark_class.ipynb
 3. Recommendations are generated one user at a time. To generate recommendations for a specific user, replace `user_id` in the generate recommendations section.
 4. Replace num_neighbours with the number of recommendations you want to generate
 5. Run the algorithm. 
+
+To compare results for multiple users against exact cosine, we modified the code to write recommendations to a csv file.
 
 ### Steps to run Exact Cosine
