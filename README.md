@@ -8,13 +8,15 @@ Anees, Malyeka
 Khan, Sobia
 Itani, Hamza
 
+All code was developed ourselves. We used simple pyspark functions to read in data and process it.
+
 ## How to run and reproduce results:
 
 ### Required Software Packages:
 - PySpark
 - Numpy 
 
-### Steps to Run Collaborative Filtering LSH: 
+### Steps to Run Collaborative Filtering LSH and experimental setup: 
 Filename: LSH_spark_class.ipynb
 1. For SparkSession, replace worker nodes in `.master("local[<worker nodes>]") \` with the number of nodes you want to run the algorithm on
 2. Replace `MovieLens_data_path` in the Run Collaborative Filtering Pipeline section with the path to the MovieLens 20M ratings csv file.
