@@ -10,6 +10,10 @@ Itani, Hamza
 
 All code was developed ourselves. We used pyspark functions to read in data and process it.
 
+## Dataset: 
+https://www.kaggle.com/datasets/grouplens/movielens-20m-dataset
+
+
 ## How to run and reproduce results:
 
 ### Required Software Packages:
